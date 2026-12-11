@@ -33,7 +33,9 @@ I'm a computer science student building skills in AI and data science. Cloud AI 
 3. Clone this repo and run the tutor:
 
    ```bash
-   python local_tutor.py
+   git clone https://github.com/asif49720-cloud/Local-Tutor.git
+cd Local-Tutor
+python local_tutor.py
    ```
 
    Or name the model directly:
